@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+*.cnf
+*.pem
+*.key
+config.php
+!/dev/config.php
+# Local state, caches and packages
+/dev/state/
+/tienda-privada/cache/
+node_modules/
+vendor/
+# Backups and deliveries
+*.zip
+*.sql.gz
+*.tar.gz
